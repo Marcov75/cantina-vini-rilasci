@@ -1,1 +1,1 @@
-Prima versione per Android: si installa sul tablet e si aggiorna da sola.
+In Dati, il messaggio di Controlla aggiornamenti compare subito sotto il pulsante.
