@@ -1,0 +1,1 @@
+Prima versione per Android: si installa sul tablet e si aggiorna da sola.
