@@ -1,9 +1,17 @@
 {
-  "versione": "0.4.1",
-  "versionCode": 401,
-  "url": "https://github.com/Marcov75/cantina-vini-rilasci/raw/main/cantina-vini-0.4.1.apk",
+  "versione": "0.5.0",
+  "versionCode": 500,
+  "url": "https://github.com/Marcov75/cantina-vini-rilasci/raw/main/cantina-vini-0.5.0.apk",
   "novita": [
-    "In Dati, il messaggio di Controlla aggiornamenti compare subito sotto il pulsante."
+    "La schermata «Dati» ora si chiama «Impostazioni»: dentro ci sono il nome della cantina, l'aspetto, il backup, il file dati e gli aggiornamenti.",
+    "In Impostazioni, sotto «Novità», c'è l'elenco di cosa è cambiato in ogni versione: lo trovi anche dopo aver aggiornato.",
+    "La prima volta che apri l'app dopo un aggiornamento compare un riquadro con le novità.",
+    "L'aggiornamento si scarica e si installa dall'app stessa: premi «Scarica e installa» e conferma la schermata di Android, senza cercare il file fra i download.",
+    "Le tendine del modulo di un vino (tipologia, regione, vitigni…) non spariscono più quando appare la tastiera: ora sono un elenco dentro la pagina.",
+    "Il formato della bottiglia (0,75 L, Magnum 1,5 L, Double Magnum 3 L…) si sceglie in ogni vino; in Impostazioni puoi aggiungere, modificare ed eliminare i formati.",
+    "Abbinamenti e finestra suggeriti cambiano da vino a vino (Brunello, Amarone, Merlot, Cabernet, Primitivo, Champagne…): sono indicativi e li correggi nella tabella dei suggerimenti.",
+    "Nella scheda di un vino compare la temperatura di servizio consigliata.",
+    "Per Franciacorta, Trento Doc, Alta Langa e Champagne la stima della finestra ricorda che conta la data di sboccatura."
   ],
-  "data": "2026-12-19"
+  "data": "2026-12-21"
 }
