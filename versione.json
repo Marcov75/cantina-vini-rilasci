@@ -1,10 +1,10 @@
 {
-  "versione": "0.6.0",
-  "versionCode": 600,
-  "url": "https://github.com/Marcov75/cantina-vini-rilasci/raw/main/cantina-vini-0.6.0.apk",
+  "versione": "0.7.0",
+  "versionCode": 700,
+  "url": "https://github.com/Marcov75/cantina-vini-rilasci/raw/main/cantina-vini-0.7.0.apk",
   "novita": [
-    "In Liste, sotto la tabella dei suggerimenti, «Aggiorna i vini già inseriti…» mostra cosa cambia in finestra e abbinamenti dei vini salvati; gli abbinamenti sono sostituiti da quelli della tabella.",
-    "L'app cerca una versione nuova anche quando la riapri dopo averla lasciata in secondo piano, e riprova quando torna la rete: non solo all'avvio."
+    "In Impostazioni, «Salva una copia nel tablet» mette il backup nella cartella Documenti > Cantina, senza bisogno di WhatsApp o della mail. Resta anche se disinstalli l'app.",
+    "Sulla Carta dei vini un riquadro propone finestra e abbinamenti per i vini già inseriti: «Guarda e aggiorna», controlla, poi «Aggiorna i vini spuntati»."
   ],
   "data": "2026-12-23"
 }
