@@ -1,10 +1,9 @@
 {
-  "versione": "0.7.0",
-  "versionCode": 700,
-  "url": "https://github.com/Marcov75/cantina-vini-rilasci/raw/main/cantina-vini-0.7.0.apk",
+  "versione": "0.7.1",
+  "versionCode": 701,
+  "url": "https://github.com/Marcov75/cantina-vini-rilasci/raw/main/cantina-vini-0.7.1.apk",
   "novita": [
-    "In Impostazioni, «Salva una copia nel tablet» mette il backup nella cartella Documenti > Cantina, senza bisogno di WhatsApp o della mail. Resta anche se disinstalli l'app.",
-    "Sulla Carta dei vini un riquadro propone finestra e abbinamenti per i vini già inseriti: «Guarda e aggiorna», controlla, poi «Aggiorna i vini spuntati»."
+    "In «Modifica vino» ora si può correggere il prezzo di acquisto a bottiglia. Se il vino ha più carichi, ogni prezzo si cambia nello Storico con il pulsante «Prezzo»."
   ],
   "data": "2026-12-23"
 }
