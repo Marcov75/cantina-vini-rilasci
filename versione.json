@@ -1,9 +1,10 @@
 {
-  "versione": "0.7.1",
-  "versionCode": 701,
-  "url": "https://github.com/Marcov75/cantina-vini-rilasci/raw/main/cantina-vini-0.7.1.apk",
+  "versione": "0.8.0",
+  "versionCode": 800,
+  "url": "https://github.com/Marcov75/cantina-vini-rilasci/raw/main/cantina-vini-0.8.0.apk",
   "novita": [
-    "In «Modifica vino» ora si può correggere il prezzo di acquisto a bottiglia. Se il vino ha più carichi, ogni prezzo si cambia nello Storico con il pulsante «Prezzo»."
+    "Per decidere cosa ricomprare: in «Filtri», alla voce «Mostra», scegli «Già bevuti». Vedi quante bottiglie hai bevuto, quando, il voto e la recensione, e puoi filtrare per tipologia e regione.",
+    "Quando scarichi una bottiglia puoi scrivere subito la recensione, e la ricerca ora guarda anche lì."
   ],
-  "data": "2026-12-23"
+  "data": "2026-12-25"
 }
